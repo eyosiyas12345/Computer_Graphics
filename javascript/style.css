@@ -1,0 +1,12 @@
+canvas{
+  border: 1px solid black;
+  width: 680px;
+  height: 480px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top:0;
+  bottom: 0; 
+  margin: auto;
+  background-color: rgb(233, 233, 233);
+}
